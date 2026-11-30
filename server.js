@@ -27,8 +27,8 @@ function miniUrl() { return String((typeof DB !== 'undefined' && DB && DB.miniUr
 const SUPPORT_USERNAME = String(process.env.SUPPORT_USERNAME || 'Nexvail1').trim().replace(/^@/, '');
 const SUPPORT_URL = 'https://t.me/' + SUPPORT_USERNAME;
 const TG_CHANNEL_URL = String(process.env.TG_CHANNEL_URL || 'https://t.me/BrainrotLucktgk').trim();
-const CHANNEL_ID = String(process.env.TG_CHANNEL_ID || '@BrainrotLucktgk').trim();   // канал для постов с промокодами (бот должен быть админом канала)
-const OWNER = String(process.env.OWNER_USERNAME || 'vaniilino4ka').trim().replace(/^@/, '').toLowerCase();
+const CHANNEL_ID = String(process.env.TG_CHANNEL_ID || '@SaintStreams').trim();   // канал для постов с промокодами (бот должен быть админом канала)
+const OWNER = String(process.env.OWNER_USERNAME || 'saintezz7').trim().replace(/^@/, '').toLowerCase();
 const INITIAL_OPS = (process.env.OPS || '').split(',').map(s => s.trim().replace(/^@/, '').toLowerCase()).filter(Boolean);
 
 // Операторов по умолчанию нет. Ник в Roblox каждый оператор указывает сам при каждом принятии заявки.
