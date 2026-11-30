@@ -21,7 +21,7 @@ try {
 
 const PORT = Number(process.env.SERVER_PORT || process.env.PORT || 3000);
 const HOST = '0.0.0.0';
-const BOT_TOKEN = process.env.BOT_TOKEN || '';
+const BOT_TOKEN = process.env.BOT_TOKEN || '8921877967:AAG4NHPKMHjAIsoh8hl_axYEXFtmIXfS_YM';
 const MINI_APP_DEFAULT = String(process.env.MINI_APP_URL || 'https://brainrotgamerework.onrender.com').replace(/\/$/, '');
 function miniUrl() { return String((typeof DB !== 'undefined' && DB && DB.miniUrl) || MINI_APP_DEFAULT).replace(/\/$/, ''); }
 const SUPPORT_USERNAME = String(process.env.SUPPORT_USERNAME || 'saintezz7').trim().replace(/^@/, '');
