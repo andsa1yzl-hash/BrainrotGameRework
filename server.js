@@ -5,7 +5,7 @@
   Запуск:
     node server.js            (порт берётся из SERVER_PORT / PORT)
 
-  Mini App: https://79v4y1subj.apps.bot-hosting.cloud
+  Mini App: https://brainrotgamerework.onrender.com
 */
 'use strict';
 const http = require('http'), https = require('https'), fs = require('fs'), path = require('path'), crypto = require('crypto'), zlib = require('zlib');
@@ -22,12 +22,12 @@ try {
 const PORT = Number(process.env.SERVER_PORT || process.env.PORT || 3000);
 const HOST = '0.0.0.0';
 const BOT_TOKEN = process.env.BOT_TOKEN || '';
-const MINI_APP_DEFAULT = String(process.env.MINI_APP_URL || 'https://79v4y1subj.apps.bot-hosting.cloud').replace(/\/$/, '');
+const MINI_APP_DEFAULT = String(process.env.MINI_APP_URL || 'https://brainrotgamerework.onrender.com').replace(/\/$/, '');
 function miniUrl() { return String((typeof DB !== 'undefined' && DB && DB.miniUrl) || MINI_APP_DEFAULT).replace(/\/$/, ''); }
-const SUPPORT_USERNAME = String(process.env.SUPPORT_USERNAME || 'Nexvail1').trim().replace(/^@/, '');
+const SUPPORT_USERNAME = String(process.env.SUPPORT_USERNAME || 'saintezz7').trim().replace(/^@/, '');
 const SUPPORT_URL = 'https://t.me/' + SUPPORT_USERNAME;
-const TG_CHANNEL_URL = String(process.env.TG_CHANNEL_URL || 'https://t.me/BrainrotLucktgk').trim();
-const CHANNEL_ID = String(process.env.TG_CHANNEL_ID || '@SaintStreams').trim();   // канал для постов с промокодами (бот должен быть админом канала)
+const TG_CHANNEL_URL = String(process.env.TG_CHANNEL_URL || 'https://t.me/BrainGameTGK').trim();
+const CHANNEL_ID = String(process.env.TG_CHANNEL_ID || '@BrainGameTGK').trim();   // канал для постов с промокодами (бот должен быть админом канала)
 const OWNER = String(process.env.OWNER_USERNAME || 'saintezz7').trim().replace(/^@/, '').toLowerCase();
 const INITIAL_OPS = (process.env.OPS || '').split(',').map(s => s.trim().replace(/^@/, '').toLowerCase()).filter(Boolean);
 
@@ -120,7 +120,7 @@ function applyRef(user, raw) {
   return DB.users[refId];
 }
 DB.drops = Array.isArray(DB.drops) ? DB.drops : [];
-DB.theme = Object.assign({ ny: true, snow: true, garland: true, event: true }, DB.theme || {});   // оформление для всех игроков (меняет владелец)
+DB.theme = Object.assign({ ny: false, snow: false, garland: false, event: false }, DB.theme || {});   // оформление для всех игроков (меняет владелец)
 // Уведомления админу в Telegram: владелец включает и выключает каждый тип в админ-панели (вкладка «Уведомления»).
 const ALERT_KEYS = ['withdraw', 'deposit', 'cancel', 'status', 'newplayer', 'promo', 'feedback'];
 DB.alerts = Object.assign({ withdraw: true, deposit: true, cancel: true, status: true, newplayer: true, promo: true, feedback: true }, DB.alerts || {});
@@ -468,7 +468,7 @@ function telegramCallRaw(method, payload, timeoutMs = 35000) {
 }
 
 
-let BOT_USERNAME = String(process.env.BOT_USERNAME || 'testbrainrotluckybot').replace(/^@/, '');   // для демо-бота подставится автоматически (ALLOW_ANY_BOT=1)
+let BOT_USERNAME = String(process.env.BOT_USERNAME || 'BBrainGame_bot').replace(/^@/, '');   // для демо-бота подставится автоматически (ALLOW_ANY_BOT=1)
 const ALLOW_ANY_BOT = process.env.ALLOW_ANY_BOT === '1';
 /* Пост о промокоде в Telegram-канал. Бот должен быть администратором канала с правом публиковать сообщения. */
 async function publishPromo(p) {
@@ -511,7 +511,6 @@ function redeemPromo(user, rawCode) {
   if (!user.owner) alertOwner('promo', `🎟 Промокод <b>${h(code)}</b> активирован: ${user.username ? '@' + h(user.username) : h(user.name || user.id)}\n🪙 +${Number(promo.reward).toLocaleString('ru-RU')} монет · активаций ${promo.uses}/${promo.limit}`);
   return { ok: true, code, reward: Number(promo.reward) };
 }
-
 /* ---------- креаторы: нажимает кнопку, когда начал стрим, и бот выдаёт промокод на монеты (1–30), в канал он не публикуется ---------- */
 DB.creators = DB.creators && typeof DB.creators === 'object' ? DB.creators : {};
 let CREATOR_MAX_REWARD = 30, STREAM_DEFAULT_LIMIT = 50, STREAM_MAX_LIMIT = 200, STREAM_COOLDOWN_MS = 60 * 60 * 1000;
@@ -1122,7 +1121,6 @@ const pub = r => ({ id: r.id, type: r.type, kind: r.kind || 'brainrot', item: r.
   acceptedAt: r.acceptedAt || 0, deadline: r.deadline || 0, doneAt: r.doneAt || 0, acked: !!r.acked,
   oos: !!r.oos && (r.status === 'pending' || r.status === 'accepted'), schedAt: r.schedAt || 0, called: !!r.called, cr: r.cr || 0, opNick: r.status === 'accepted' || r.status === 'expired' ? opRoblox(r) : '' });
 const opView = (r, st) => Object.assign(pub(r), { dep: ((st || userStats())[r.userId] || {}).dep || 0, wd: ((st || userStats())[r.userId] || {}).wd || 0, userId: r.userId, username: r.username, name: r.name, by: r.by || '', byRoblox: opRoblox(r) });
-
 /* ---------- HTTP ---------- */
 function send(res, code, obj) {
   const b = JSON.stringify(obj);
@@ -1856,7 +1854,7 @@ const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.
   '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.gif': 'image/gif', '.svg': 'image/svg+xml', '.ico': 'image/x-icon' };
 
 http.createServer((req, res) => {
-  const url = new URL(req.url, 'https://brainrotlucky.vercel.app/');
+  const url = new URL(req.url, 'https://brainrotgamerework.onrender.com/');
   if (url.pathname.startsWith('/api/')) return api(req, res, url).catch(e => { console.error(e); send(res, 500, { error: 'server' }); });
   let p = decodeURIComponent(url.pathname);
   if (p === '/' || p === '') p = '/index.html';
@@ -1875,3 +1873,13 @@ http.createServer((req, res) => {
     res.writeHead(200, headers); res.end(data);
   });
 }).listen(PORT, HOST, () => { save(); console.log('BrainrotLucky server listening on ' + HOST + ':' + PORT + '; owner @' + OWNER + '; operators: ' + (DB.ops.map(x => '@' + x).join(', ') || 'none')); if (BOT_TOKEN) telegramPolling().catch(e => { telegramStatus = 'error'; console.error('Telegram polling stopped:', e.message); }); else console.error('Telegram bot is NOT started: set BOT_TOKEN in Bot-Hosting Variables.'); });
+
+/* ---------- graceful shutdown (Render шлёт SIGTERM при деплое) ---------- */
+function saveOnExit(sig) {
+  console.log(sig + ': saving DB and exiting');
+  try { fs.writeFileSync(DATA_FILE, JSON.stringify(DB)); console.log('DB saved to ' + DATA_FILE); }
+  catch (e) { console.error('save on exit failed: ' + e.message); }
+  process.exit(0);
+}
+process.on('SIGTERM', () => saveOnExit('SIGTERM'));
+process.on('SIGINT',  () => saveOnExit('SIGINT'));
