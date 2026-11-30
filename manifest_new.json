@@ -1,0 +1,429 @@
+{
+  "found": [
+    {
+      "name": "Taco Lucky Block",
+      "file": "taco-lucky-block.webp",
+      "kind": "lucky",
+      "match": "exact",
+      "source_page": "Taco Lucky Block",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/5/5e/Taco_Lucky_Block.png/revision/latest?cb=20251007133142"
+    },
+    {
+      "name": "Admin Lucky Block",
+      "file": "admin-lucky-block.webp",
+      "kind": "lucky",
+      "match": "exact",
+      "source_page": "Admin Lucky Block",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/7/7c/AdminLuckyBlock.png/revision/latest?cb=20251007132226"
+    },
+    {
+      "name": "Los Lucky Block",
+      "file": "los-lucky-block.webp",
+      "kind": "lucky",
+      "match": "alias",
+      "source_page": "Los Lucky Blocks",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/1/15/Los_Lucky_Blocks.png/revision/latest?cb=20260918005043"
+    },
+    {
+      "name": "Los Taco Blocks",
+      "file": "los-taco-blocks.webp",
+      "kind": "lucky",
+      "match": "exact",
+      "source_page": "Los Taco Blocks",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/6/6f/Los_Taco_Blocks.png/revision/latest?cb=20260705005534"
+    },
+    {
+      "name": "Alien Slap",
+      "file": "alien-slap.webp",
+      "kind": "gear",
+      "match": "file",
+      "source_page": "Alien_Slap.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/7/7f/Alien_Slap.png/revision/latest?cb=20250901210944"
+    },
+    {
+      "name": "Yin Yang Slap",
+      "file": "yin-yang-slap.webp",
+      "kind": "gear",
+      "match": "file",
+      "source_page": "Yin_Yang_Slap.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/8/8b/Yin_Yang_Slap.png/revision/latest?cb=20251003171441"
+    },
+    {
+      "name": "Bee Lucky Block",
+      "file": "bee-lucky-block.webp",
+      "kind": "lucky",
+      "match": "exact",
+      "source_page": "Bee Lucky Block",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/3/35/Bee_Lucky_Block.png/revision/latest?cb=20260823031823"
+    },
+    {
+      "name": "Radioactive Slap",
+      "file": "radioactive-slap.webp",
+      "kind": "gear",
+      "match": "file",
+      "source_page": "Radioactive_Slap.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/f/f3/Radioactive_Slap.png/revision/latest?cb=20260629105521"
+    },
+    {
+      "name": "Secret Lucky Block",
+      "file": "secret-lucky-block.webp",
+      "kind": "lucky",
+      "match": "exact",
+      "source_page": "Secret Lucky Block",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/3/3a/SecretLuckyBlock.png/revision/latest?cb=20251125192757"
+    },
+    {
+      "name": "Octo Lucky Block",
+      "file": "octo-lucky-block.webp",
+      "kind": "lucky",
+      "match": "exact",
+      "source_page": "Octo Lucky Block",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/1/13/Octo_Lucky_Block.png/revision/latest?cb=20260616235334"
+    },
+    {
+      "name": "Valentine Base",
+      "file": "valentine-base.webp",
+      "kind": "base",
+      "match": "fuzzy",
+      "source_page": "Valentine's Gifts",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/8/80/Valentine%27s_Gifts.png/revision/latest?cb=20260214163351"
+    },
+    {
+      "name": "Aquatic Base",
+      "file": "aquatic-base.webp",
+      "kind": "base",
+      "match": "file",
+      "source_page": "Aquatic_Base.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/4/45/Aquatic_Base.png/revision/latest?cb=20251115215222"
+    },
+    {
+      "name": "Ketupat Kepat",
+      "file": "ketupat-kepat.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Ketupat Kepat",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/a/ac/KetupatKepat.png/revision/latest?cb=20260905174439"
+    },
+    {
+      "name": "Easter Base",
+      "file": "easter-base.webp",
+      "kind": "base",
+      "match": "file",
+      "source_page": "Easter_Base.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/f/fd/Easter_Base.png/revision/latest?cb=20260405010152"
+    },
+    {
+      "name": "Lava Slap",
+      "file": "lava-slap.webp",
+      "kind": "gear",
+      "match": "fuzzy",
+      "source_page": "Slap",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/4/4c/Slap.gif/revision/latest?cb=20251124165541"
+    },
+    {
+      "name": "Gingerbread Base",
+      "file": "gingerbread-base.webp",
+      "kind": "base",
+      "match": "file",
+      "source_page": "Gingerbread_Base_Leak.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/e/ec/Gingerbread_Base_Leak.png/revision/latest?cb=20251222195914"
+    },
+    {
+      "name": "Halloween Base",
+      "file": "halloween-base.webp",
+      "kind": "base",
+      "match": "file",
+      "source_page": "Halloween_Base.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/5/53/Halloween_Base.png/revision/latest?cb=20251109063823"
+    },
+    {
+      "name": "Ketchuru and Musturu",
+      "file": "ketchuru-and-musturu.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Ketchuru and Musturu",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/1/14/Ketchuru.png/revision/latest?cb=20251021163857"
+    },
+    {
+      "name": "Octo Base",
+      "file": "octo-base.webp",
+      "kind": "base",
+      "match": "file",
+      "source_page": "Octo_Base.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/c/c4/Octo_Base.png/revision/latest?cb=20260611185522"
+    },
+    {
+      "name": "Christmas Base",
+      "file": "christmas-base.webp",
+      "kind": "base",
+      "match": "file",
+      "source_page": "Christmas_Base_Leak.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/3/34/Christmas_Base_Leak.png/revision/latest?cb=20251222195842"
+    },
+    {
+      "name": "Rose Base",
+      "file": "rose-base.webp",
+      "kind": "base",
+      "match": "file",
+      "source_page": "Rose_Base_Icon.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/d/d1/Rose_Base_Icon.png/revision/latest?cb=20260720040025"
+    },
+    {
+      "name": "Candy Slap",
+      "file": "candy-slap.webp",
+      "kind": "gear",
+      "match": "fuzzy",
+      "source_page": "Slap",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/4/4c/Slap.gif/revision/latest?cb=20251124165541"
+    },
+    {
+      "name": "La Romantic Grande",
+      "file": "la-romantic-grande.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "La Romantic Grande",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/0/06/La_Romantic_Grande.png/revision/latest?cb=20260327204048"
+    },
+    {
+      "name": "Pot of Gold Base",
+      "file": "pot-of-gold-base.webp",
+      "kind": "base",
+      "match": "file",
+      "source_page": "Pot_of_Gold_Base_Icon.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/c/cb/Pot_of_Gold_Base_Icon.png/revision/latest?cb=20260720040024"
+    },
+    {
+      "name": "Waverider",
+      "file": "waverider.webp",
+      "kind": "gear",
+      "match": "fuzzy",
+      "source_page": "Escape Tsunami LTM",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/c/cc/EscapeTsu.png/revision/latest?cb=20260124225336"
+    },
+    {
+      "name": "Lucky Base",
+      "file": "lucky-base.webp",
+      "kind": "base",
+      "match": "file",
+      "source_page": "Lucky_Base.jpeg",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/1/17/Lucky_Base.jpeg/revision/latest?cb=20260319114605"
+    },
+    {
+      "name": "Tuff Toucan",
+      "file": "tuff-toucan.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Tuff Toucan",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/3/3e/TuffToucan.png/revision/latest?cb=20260101134815"
+    },
+    {
+      "name": "Taco Base",
+      "file": "taco-base.webp",
+      "kind": "base",
+      "match": "file",
+      "source_page": "Taco_Base_Icon.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/f/f7/Taco_Base_Icon.png/revision/latest?cb=20260720040025"
+    },
+    {
+      "name": "Witch Broom",
+      "file": "witch-broom.webp",
+      "kind": "gear",
+      "match": "fuzzy",
+      "source_page": "Robux Shop",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/a/af/Robux_Shop.png/revision/latest?cb=20260709142747"
+    },
+    {
+      "name": "Summer Base",
+      "file": "summer-base.webp",
+      "kind": "base",
+      "match": "file",
+      "source_page": "Summer_Base.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/4/46/Summer_Base.png/revision/latest?cb=20260611181935"
+    },
+    {
+      "name": "Cupid Wings",
+      "file": "cupid-wings.webp",
+      "kind": "gear",
+      "match": "fuzzy",
+      "source_page": "Cupid Cupid Sahur",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/8/89/Cupid_Cupid_Sahur.png/revision/latest?cb=20260328010042"
+    },
+    {
+      "name": "Bunny Basket Base",
+      "file": "bunny-basket-base.webp",
+      "kind": "base",
+      "match": "file",
+      "source_page": "Bunny_Basket_Base_Skin_Icon.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/a/ab/Bunny_Basket_Base_Skin_Icon.png/revision/latest?cb=20260720040019"
+    },
+    {
+      "name": "Pineaplino",
+      "file": "pineaplino.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Pineaplino",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/a/a0/Pineaplino.png/revision/latest?cb=20260425183125"
+    },
+    {
+      "name": "Tralaledon",
+      "file": "tralaledon.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Tralaledon",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/3/34/Tralaledon.png/revision/latest?cb=20260630134800"
+    },
+    {
+      "name": "Festive Lucky Block",
+      "file": "festive-lucky-block.webp",
+      "kind": "lucky",
+      "match": "exact",
+      "source_page": "Festive Lucky Block",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/2/24/FestiveLuckyBlockRealF4Leak.png/revision/latest?cb=20251130105118"
+    },
+    {
+      "name": "Boppin Bunny",
+      "file": "boppin-bunny.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Boppin Bunny",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/b/bc/Boppin_Bunny.png/revision/latest?cb=20260405151129"
+    },
+    {
+      "name": "Egg Lucky Block",
+      "file": "egg-lucky-block.webp",
+      "kind": "lucky",
+      "match": "exact",
+      "source_page": "Egg Lucky Block",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/a/a4/EggBlock.png/revision/latest?cb=20260405230823"
+    },
+    {
+      "name": "Raccooni Jandelini",
+      "file": "raccooni-jandelini.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Raccooni Jandelini",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/c/c0/Raccooni_Jandelini.png/revision/latest?cb=20260720221922"
+    },
+    {
+      "name": "Snailo Clovero",
+      "file": "snailo-clovero.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Snailo Clovero",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/a/ae/Snailo_Clovero.png/revision/latest?cb=20260428170051"
+    },
+    {
+      "name": "Las Sis",
+      "file": "las-sis.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Las Sis",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/e/e8/Las_Sis.png/revision/latest?cb=20260417151204"
+    },
+    {
+      "name": "John Doe",
+      "file": "john-doe.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "John Doe",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/3/33/John_Doe.png/revision/latest?cb=20260914212919"
+    },
+    {
+      "name": "Santa Sleigh",
+      "file": "santa-sleigh.webp",
+      "kind": "gear",
+      "match": "fuzzy",
+      "source_page": "Santa's Shop",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/1/13/Santa%27sShop.png/revision/latest?cb=20260725125839"
+    },
+    {
+      "name": "Bloodmoon Slap",
+      "file": "bloodmoon-slap.webp",
+      "kind": "gear",
+      "match": "fuzzy",
+      "source_page": "Slap",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/4/4c/Slap.gif/revision/latest?cb=20251124165541"
+    },
+    {
+      "name": "Chillin Chili",
+      "file": "chillin-chili.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Chillin Chili",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/7/70/Chilin_Chili.png/revision/latest?cb=20251226231712"
+    },
+    {
+      "name": "Hopilikalika Hopilikalako",
+      "file": "hopilikalika-hopilikalako.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Hopilikalika Hopilikalako",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/7/7f/Hopilikalika_Hopilikalako.png/revision/latest?cb=20260405145622"
+    },
+    {
+      "name": "La Craft Machine",
+      "file": "la-craft-machine.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "La Craft Machine",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/7/71/La_Craft_Machine.png/revision/latest?cb=20260912203813"
+    },
+    {
+      "name": "Gym Bros",
+      "file": "gym-bros.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Gym Bros",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/b/b7/Gym_Bros.png/revision/latest?cb=20260419152519"
+    },
+    {
+      "name": "Tralalero Base",
+      "file": "tralalero-base.webp",
+      "kind": "base",
+      "match": "file",
+      "source_page": "Tralalero_Base_Skin_Icon.png",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/c/cc/Tralalero_Base_Skin_Icon.png/revision/latest?cb=20260725091036"
+    },
+    {
+      "name": "Rainbow Hammer",
+      "file": "rainbow-hammer.webp",
+      "kind": "gear",
+      "match": "fuzzy",
+      "source_page": "Gears",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/2/2d/Slap_Glove.png/revision/latest?cb=20251124171408"
+    },
+    {
+      "name": "Lazy Ducky",
+      "file": "lazy-ducky.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Lazy Ducky",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/e/ee/Lazy_Ducky.png/revision/latest?cb=20260508151814"
+    },
+    {
+      "name": "Bloodmoon Hammer",
+      "file": "bloodmoon-hammer.webp",
+      "kind": "gear",
+      "match": "fuzzy",
+      "source_page": "Gears",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/2/2d/Slap_Glove.png/revision/latest?cb=20251124171408"
+    },
+    {
+      "name": "Dragon Aquanini",
+      "file": "dragon-aquanini.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Dragon Aquanini",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/0/0c/Dragon_aquanini_but_high_graphism.png/revision/latest?cb=20260610135509"
+    },
+    {
+      "name": "Polaroidini",
+      "file": "polaroidini.webp",
+      "kind": "brainrot",
+      "match": "exact",
+      "source_page": "Polaroidini",
+      "source_url": "https://static.wikia.nocookie.net/stealabr/images/7/76/Polaroidini.png/revision/latest?cb=20260812021424"
+    }
+  ],
+  "missing": []
+}

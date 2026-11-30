@@ -1,0 +1,13 @@
+{
+  "name": "brainrot-lucky",
+  "version": "3.1.0",
+  "private": true,
+  "description": "Brainrot Lucky Telegram Mini App and API server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
